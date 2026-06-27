@@ -1,0 +1,17 @@
+# Core simulation + control
+pybullet
+numpy
+
+# LLM brain + voice
+groq
+sounddevice          # microphone capture (desktop voice control)
+
+# Vision / perception
+Pillow
+
+# Rendering demo clips (headless)
+imageio
+imageio-ffmpeg
+
+# Optional: YCB meshes for the kitchen / workshop scenes
+pybullet-object-models
