@@ -1,0 +1,19 @@
+level,command,expected,got_intent,success,sorted_n,rounds,duration_s,stopped,hit_cap
+intent,put the red block in the red bucket,task,task,1,,,,,,,
+intent,pick up a blue block and drop it in the blue bucket,task,task,1,,,,,,,
+intent,move one green block to the green zone,task,task,1,,,,,,,
+intent,place a yellow block in the yellow bucket,task,task,1,,,,,,,
+intent,put a red cube in the red bucket,task,task,1,,,,,,,
+intent,sort everything into its colour bucket,job,job,1,,,,,,,
+intent,your job is to sort all the blocks,job,job,1,,,,,,,
+intent,put all the red and blue ones in their buckets,job,job,1,,,,,,,
+intent,keep sorting until everything is in its bucket,job,job,1,,,,,,,
+intent,clear the whole table into the right buckets,job,job,1,,,,,,,
+task,put the red block in the red bucket,,,1,1,1,1.3,True,False
+task,put the red block in the red bucket,,,1,1,1,15.5,True,False
+task,put the red block in the red bucket,,,0,0,1,19.2,True,False
+task,put the red block in the red bucket,,,1,1,1,16.5,True,False
+task,put the red block in the red bucket,,,1,1,1,18.4,True,False
+job,sort everything into its colour bucket,,,0,10,0,129.5,True,False
+job,sort everything into its colour bucket,,,0,0,1,0.3,True,False
+job,sort everything into its colour bucket,,,0,0,1,0.3,True,False
